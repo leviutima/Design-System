@@ -49,4 +49,4 @@ The system theme applies by default. Set `data-theme="light"` or `data-theme="da
 
 ## Customizing
 
-Every component accepts `className`, and a later Tailwind class replaces the one it conflicts with. The system font is used by default. To change it, override `--font-sans` and `--font-mono` in your own `@theme`.
+Every component accepts `className`, and a later Tailwind class replaces the one it conflicts with. Text uses Inter, bundled with the package from `@fontsource-variable/inter` (no request to a font CDN), with optical sizing and the `cv02`, `cv03`, `cv04` and `cv11` glyph alternates. Code uses the system monospace font. To change either, override `--font-sans`, `--font-sans--font-feature-settings` or `--font-mono` in your own `@theme`.

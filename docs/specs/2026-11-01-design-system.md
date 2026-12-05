@@ -38,7 +38,7 @@ O pacote entrega JavaScript e `styles.css`, sem CSS pré-compilado. O `styles.cs
 - **Forma:** raio de 4px nos controles, 6px em `Card`, `Table` e `Alert`, borda clara de 1px e nenhuma sombra. `Radio` e `Switch` são redondos.
 - **Interação:** hover e pressionar só mudam levemente a superfície, com transição de 100 ms.
 - **Foco:** contorno de 2px afastado 1px do componente, só com `focus-visible`.
-- **Tipografia:** fonte do sistema, em tamanhos compactos (14px nos controles). Pode ser trocada pelos tokens `--font-sans` e `--font-mono`.
+- **Tipografia:** Inter variável (com optical sizing e as alternativas `cv02`, `cv03`, `cv04` e `cv11`), empacotada via `@fontsource-variable/inter`, sem CDN; monoespaçada do sistema para código. Tamanhos compactos (14px nos controles). Pode ser trocada pelos tokens `--font-sans`, `--font-sans--font-feature-settings` e `--font-mono`.
 - **Erro:** sem vermelho. Borda mais escura, ícone e mensagem, com `aria-invalid` e `aria-describedby`.
 
 ## Componentes
